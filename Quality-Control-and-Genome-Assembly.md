@@ -1,3 +1,4 @@
+# Quality Control and Genome Assembly
 ## Methods:
 - Obtained raw Nanopore and Illumina sequencing data for hyperproducer S. rimosus (HP126).
 - Performed quality control using FastQC to assess the quality of the sequencing reads.
