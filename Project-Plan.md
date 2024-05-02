@@ -17,8 +17,6 @@ wild-type genome.
 
 ## 3. Timeline
 
-## Timeline
-
 | Checkpoints | Tasks |
 |-------------|-------|
 | 28/3        | Project Setup |
