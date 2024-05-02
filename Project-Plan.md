@@ -14,10 +14,7 @@ wild-type genome.
 5. Document findings and methodologies for future reference.
 
 ![Project plan_updated](https://github.com/jasi9133/Genome-Analysis-Project/assets/165164493/ac6e968e-654b-41a0-a47c-394f5fad282d)
-old old 
-![Project plan](https://github.com/jasi9133/Genome-Analysis-Project/assets/165
-![Project plan_updated](https://github.com/jasi9133/Genome-Analysis-Project/assets/165164493/dd69a9d0-cb4c-41c6-9e6c-a04185c36e81)
-164493/662d8f7e-265e-4d89-bda0-582135472d58)
+
 
 ## 3. Timeline
 
