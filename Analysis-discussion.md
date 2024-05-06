@@ -8,7 +8,7 @@
 
 ## Results:
 - FastQC reports indicated high sequencing quality for both Nanopore and Illumina reads.
-- Flye assembly produced initial contigs with an N50 of XX, covering XX% of the genome.
+- Flye assembly produced initial contigs with an N50 of 550792, covering 93.81% of the genome.
 - Trimmomatic effectively removed adapter sequences and low-quality bases from Illumina reads.
 
 ## Discussion:
@@ -18,7 +18,7 @@
 
 # Polishing 
 ## Methods:
-- Used Illumina reads to polish the assembly for error correction and accuracy improvement.
+- Illumina reads were used to polish the assembly for error correction and accuracy improvement.
 - Utilized Pilon for error correction and refinement of the assembly.
 
 ## Results:
